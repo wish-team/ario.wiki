@@ -1,1 +1,1 @@
-Welcome to the ario wiki!
+Welcome to the **Ario** wiki!
